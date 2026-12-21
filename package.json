@@ -1,10 +1,10 @@
 {
-  "name": "ag-usage",
+  "name": "ag-usage-patched",
   "version": "2.6.0",
-  "displayName": "AG Usage",
+  "displayName": "AG Usage (patched)",
   "description": "Track usage of Antigravity AI models",
   "author": "Cristian Militaru",
-  "publisher": "crsx",
+  "publisher": "zen",
   "repository": {
     "type": "git",
     "url": "https://github.com/crsxmilitaru/ag-usage"
