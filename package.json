@@ -147,6 +147,12 @@
           ],
           "description": "How to display the quota limits in the status bar."
         },
+        "ag-usage.statusBarResetTime": {
+          "type": "string",
+          "enum": ["off", "relative", "absolute", "both"],
+          "default": "off",
+          "description": "Show reset times next to the 5-hour and weekly percentages in the status bar. Uses absoluteTimeFormat and dateFormatLocale. When not 'off', takes precedence over statusBarCountdown and statusBarWeeklyReset."
+        },
         "ag-usage.statusBarCountdown": {
           "type": "boolean",
           "default": true,
